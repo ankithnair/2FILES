@@ -85,5 +85,5 @@ Past companies: RBC, Deloitte
 
 ---
 
-**Part 2: what to actually send these people. Coming soon.**
+**Part 2: what to actually send these people. [Read the Referral Message Playbook](messages.md).**
 Follow [@ankithings](https://www.instagram.com/ankithings/) on Instagram so you don't miss it.
